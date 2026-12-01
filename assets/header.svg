@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Youssef Gharbi — Full-stack developer</title>
+  <desc id="desc">A charcoal and lime banner with bold typography and an abstract geometric Y. Thoughtful interfaces. Solid foundations.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#D9E6D3" stroke-opacity=".055"/></pattern>
+    <linearGradient id="sculpture" x1="875" y1="104" x2="1170" y2="367" gradientUnits="userSpaceOnUse"><stop stop-color="#E4FF9D"/><stop offset=".5" stop-color="#C4F46D"/><stop offset="1" stop-color="#82B438"/></linearGradient>
+    <linearGradient id="shade" x1="1020" y1="188" x2="1130" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#668E32"/><stop offset="1" stop-color="#A3D54C"/></linearGradient>
+    <clipPath id="clip"><rect width="1280" height="460" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="460" fill="#101713"/>
+    <rect x="800" width="480" height="460" fill="url(#grid)"/>
+    <path d="M800 0V460" stroke="#D9E6D3" stroke-opacity=".12"/>
+    <path d="M0 394H1280" stroke="#D9E6D3" stroke-opacity=".16"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="56" y="40" width="38" height="28" rx="6" stroke="#D9E6D3" stroke-opacity=".3"/>
+      <text x="75" y="59" text-anchor="middle" fill="#D5F5A0" font-size="12" font-weight="700">YG</text>
+      <text x="108" y="59" fill="#B7C2B8" font-size="12" letter-spacing="2.6">DEVELOPER / BUILDER</text>
+      <text x="55" y="173" fill="#F4F6EF" font-size="91" font-weight="700" letter-spacing="-5">Youssef</text>
+      <text x="55" y="264" fill="#F4F6EF" font-size="91" font-weight="700" letter-spacing="-5">Gharbi<tspan fill="#C8F57B">.</tspan></text>
+      <text x="60" y="316" fill="#C8F57B" font-size="15" font-weight="700" letter-spacing="3">FULL-STACK DEVELOPER</text>
+      <text x="60" y="355" fill="#AFBBB0" font-size="18">Thoughtful interfaces. Solid foundations.</text>
+      <text x="60" y="432" fill="#A7B4AA" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.5">INTERFACES <tspan fill="#5E6E61">/</tspan> APIS <tspan fill="#5E6E61">/</tspan> DATA</text>
+      <text x="1220" y="432" text-anchor="end" fill="#A7B4AA" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1">@youssefgharbi12</text>
+      <text x="841" y="59" fill="#A7B4AA" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2">IDEA → INTERFACE → IMPLEMENTATION</text>
+    </g>
+    <g stroke="#C8F57B" stroke-opacity=".16">
+      <circle cx="1037" cy="226" r="159"/>
+      <circle cx="1037" cy="226" r="182" stroke-dasharray="2 9"/>
+      <path d="M1037 31V49M1037 404V386M841 226H858M1216 226H1234"/>
+    </g>
+    <ellipse cx="1047" cy="352" rx="111" ry="13" fill="#060C08" fill-opacity=".7"/>
+    <path d="M901 114H969L1036 208L1103 114H1171L1065 263V337H1007V263Z" fill="url(#sculpture)"/>
+    <path d="M1171 114L1190 132L1084 281V355H1026L1007 337H1065V263Z" fill="url(#shade)"/>
+    <path d="M969 114L1036 208L1024 226L949 122Z" fill="#F3FFC9" fill-opacity=".23"/>
+    <path d="M901 114H969L1036 208L1103 114H1171" stroke="#F1FFD5" stroke-opacity=".7"/>
+    <circle cx="896" cy="153" r="4" fill="#C8F57B"/>
+    <circle cx="1188" cy="277" r="4" fill="#C8F57B"/>
+    <path d="M1199 90H1211M1205 84V96M867 332H879M873 326V338" stroke="#C8F57B" stroke-opacity=".65"/>
+  </g>
+</svg>
